@@ -1,12 +1,11 @@
 # Deploying project
 
-1. First, ensure that your code is up-to-date and that all dependencies are installed by running the following commands in your project's root
+1. First, ensure that all dependencies are installed by running the following commands in your project's root
 directory:
 
 **`npm install`**
 
-2. You need to set up a development server to test your project locally, following command will start development server and your project will 
-be opened in browser.
+2. You need to set up a development server to test your project locally:
 
 **`npm start`**
 
@@ -19,4 +18,4 @@ be opened in browser.
 
 2. Choose the branch or directory that houses the project files for your constructed project under "Source." Select the `gh-pages` branch or the master branch with the build directory as the source if you selected the default build directory for your production build.
 
-3. Click the "Save" button after choosing the proper source. Now, GitHub Pages should be hosting your project. Simply commit and push your changes to the relevant branch or directory to update GitHub Pages when you want to push changes to your GitHub Pages site.
+3. Click the `Save` button after choosing the proper source. Now, GitHub Pages should be hosting your project. Simply commit and push your changes to the relevant branch or directory to update GitHub Pages when you want to push changes to your GitHub Pages site.
