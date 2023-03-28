@@ -1,6 +1,6 @@
 # Installation
 
- In order to install the project on a Windows or Mac computer, the following steps need to be taken.
+
 
 ### Download the following:
    1. [GIT](https://git-scm.com/downloads) 
