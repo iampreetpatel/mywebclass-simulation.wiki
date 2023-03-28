@@ -3,8 +3,6 @@
 1. First, ensure that your code is up-to-date and that all dependencies are installed by running the following commands in your project's root
 directory:
 
-**`git pull origin master`**
-
 **`npm install`**
 
 2. You need to set up a development server to test your project locally, following command will start development server and your project will 
