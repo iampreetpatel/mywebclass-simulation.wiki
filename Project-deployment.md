@@ -12,7 +12,7 @@ directory:
 3. Follow the exact deployment instructions provided by the hosting service in order to deploy your project to one, such as GitHub Pages. Typically, you must establish a new branch or repository and push your built project files to that branch or repository.
 
 
-# Github pages
+# Using Github pages
 
 1. Go to your GitHub repository's settings page and scroll down to the GitHub Pages section.
 
